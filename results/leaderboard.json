@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-01T16:21:37Z",
+  "generated_at": "2026-12-07T18:40:25Z",
   "config": {
     "tournament": "league",
     "starting_states": [
@@ -129,9 +129,9 @@
       "games": 216,
       "win_rate": 0.819,
       "avg_move_ms": 0.007,
-      "std_move_ms": 0.012,
-      "max_move_ms": 0.171,
-      "elo": 2048.493
+      "std_move_ms": 0.013,
+      "max_move_ms": 0.216,
+      "elo": 2052.281
     },
     {
       "rank": 2,
@@ -143,9 +143,9 @@
       "games": 216,
       "win_rate": 0.819,
       "avg_move_ms": 0.006,
-      "std_move_ms": 0.009,
-      "max_move_ms": 0.153,
-      "elo": 2016.665
+      "std_move_ms": 0.01,
+      "max_move_ms": 0.188,
+      "elo": 2020.639
     },
     {
       "rank": 3,
@@ -157,9 +157,9 @@
       "games": 216,
       "win_rate": 0.819,
       "avg_move_ms": 0.005,
-      "std_move_ms": 0.01,
-      "max_move_ms": 0.192,
-      "elo": 1978.764
+      "std_move_ms": 0.012,
+      "max_move_ms": 0.226,
+      "elo": 1982.548
     },
     {
       "rank": 4,
@@ -170,38 +170,38 @@
       "forfeits": 0,
       "games": 216,
       "win_rate": 0.819,
-      "avg_move_ms": 0.02,
+      "avg_move_ms": 0.019,
       "std_move_ms": 0.04,
-      "max_move_ms": 1.099,
-      "elo": 1930.165
+      "max_move_ms": 1.046,
+      "elo": 1933.313
     },
     {
       "rank": 5,
       "player": "hard_1",
-      "points": 158,
-      "wins": 158,
-      "losses": 58,
-      "forfeits": 1,
+      "points": 159,
+      "wins": 159,
+      "losses": 57,
+      "forfeits": 0,
       "games": 216,
-      "win_rate": 0.731,
-      "avg_move_ms": 101.883,
-      "std_move_ms": 328.327,
-      "max_move_ms": 1542.516,
-      "elo": 1714.257
+      "win_rate": 0.736,
+      "avg_move_ms": 86.042,
+      "std_move_ms": 276.65,
+      "max_move_ms": 1350.573,
+      "elo": 1716.209
     },
     {
       "rank": 6,
       "player": "hard_0",
-      "points": 158,
-      "wins": 158,
-      "losses": 58,
-      "forfeits": 1,
+      "points": 159,
+      "wins": 159,
+      "losses": 57,
+      "forfeits": 0,
       "games": 216,
-      "win_rate": 0.731,
-      "avg_move_ms": 101.32,
-      "std_move_ms": 328.203,
-      "max_move_ms": 1543.313,
-      "elo": 1653.008
+      "win_rate": 0.736,
+      "avg_move_ms": 85.824,
+      "std_move_ms": 278.418,
+      "max_move_ms": 1366.667,
+      "elo": 1653.296
     },
     {
       "rank": 7,
@@ -212,10 +212,10 @@
       "forfeits": 0,
       "games": 216,
       "win_rate": 0.403,
-      "avg_move_ms": 0.431,
-      "std_move_ms": 0.696,
-      "max_move_ms": 2.888,
-      "elo": 1342.34
+      "avg_move_ms": 0.376,
+      "std_move_ms": 0.601,
+      "max_move_ms": 2.517,
+      "elo": 1342.554
     },
     {
       "rank": 8,
@@ -226,10 +226,10 @@
       "forfeits": 0,
       "games": 216,
       "win_rate": 0.398,
-      "avg_move_ms": 0.437,
-      "std_move_ms": 0.697,
-      "max_move_ms": 2.822,
-      "elo": 1292.186
+      "avg_move_ms": 0.384,
+      "std_move_ms": 0.612,
+      "max_move_ms": 2.858,
+      "elo": 1291.316
     },
     {
       "rank": 9,
@@ -242,8 +242,8 @@
       "win_rate": 0.171,
       "avg_move_ms": 0.006,
       "std_move_ms": 0.009,
-      "max_move_ms": 0.202,
-      "elo": 1141.364
+      "max_move_ms": 0.193,
+      "elo": 1139.683
     },
     {
       "rank": 10,
@@ -254,24 +254,24 @@
       "forfeits": 0,
       "games": 216,
       "win_rate": 0.171,
-      "avg_move_ms": 0.006,
-      "std_move_ms": 0.01,
-      "max_move_ms": 0.234,
-      "elo": 1128.672
+      "avg_move_ms": 0.005,
+      "std_move_ms": 0.009,
+      "max_move_ms": 0.212,
+      "elo": 1125.428
     },
     {
       "rank": 11,
       "player": "random_1",
-      "points": 42,
-      "wins": 42,
-      "losses": 174,
+      "points": 40,
+      "wins": 40,
+      "losses": 176,
       "forfeits": 0,
       "games": 216,
-      "win_rate": 0.194,
+      "win_rate": 0.185,
       "avg_move_ms": 0.01,
-      "std_move_ms": 0.017,
-      "max_move_ms": 0.208,
-      "elo": 1106.049
+      "std_move_ms": 0.018,
+      "max_move_ms": 0.228,
+      "elo": 1093.028
     },
     {
       "rank": 12,
@@ -282,10 +282,10 @@
       "forfeits": 0,
       "games": 216,
       "win_rate": 0.194,
-      "avg_move_ms": 0.004,
-      "std_move_ms": 0.004,
-      "max_move_ms": 0.042,
-      "elo": 1075.672
+      "avg_move_ms": 0.003,
+      "std_move_ms": 0.002,
+      "max_move_ms": 0.017,
+      "elo": 1077.339
     },
     {
       "rank": 13,
@@ -297,8 +297,8 @@
       "games": 216,
       "win_rate": 0.227,
       "avg_move_ms": 0.011,
-      "std_move_ms": 0.035,
-      "max_move_ms": 0.906,
+      "std_move_ms": 0.036,
+      "max_move_ms": 0.96,
       "elo": 1072.366
     }
   ],
@@ -314,10 +314,10 @@
       "forfeits": 0,
       "a_avg_move_ms": 0.006,
       "b_avg_move_ms": 0.006,
-      "a_std_move_ms": 0.011,
-      "b_std_move_ms": 0.01,
-      "a_max_move_ms": 0.044,
-      "b_max_move_ms": 0.045
+      "a_std_move_ms": 0.009,
+      "b_std_move_ms": 0.011,
+      "a_max_move_ms": 0.039,
+      "b_max_move_ms": 0.068
     },
     {
       "player_a": "random_0",
@@ -328,12 +328,12 @@
       "b_wins": 7,
       "winner": "random_0",
       "forfeits": 0,
-      "a_avg_move_ms": 0.014,
+      "a_avg_move_ms": 0.011,
       "b_avg_move_ms": 0.004,
-      "a_std_move_ms": 0.016,
-      "b_std_move_ms": 0.004,
-      "a_max_move_ms": 0.052,
-      "b_max_move_ms": 0.012
+      "a_std_move_ms": 0.014,
+      "b_std_move_ms": 0.003,
+      "a_max_move_ms": 0.046,
+      "b_max_move_ms": 0.013
     },
     {
       "player_a": "random_0",
@@ -344,12 +344,12 @@
       "b_wins": 7,
       "winner": "random_0",
       "forfeits": 0,
-      "a_avg_move_ms": 0.012,
+      "a_avg_move_ms": 0.013,
       "b_avg_move_ms": 0.004,
-      "a_std_move_ms": 0.014,
-      "b_std_move_ms": 0.004,
-      "a_max_move_ms": 0.049,
-      "b_max_move_ms": 0.015
+      "a_std_move_ms": 0.018,
+      "b_std_move_ms": 0.003,
+      "a_max_move_ms": 0.107,
+      "b_max_move_ms": 0.012
     },
     {
       "player_a": "random_0",
@@ -361,11 +361,11 @@
       "winner": "medium_0",
       "forfeits": 0,
       "a_avg_move_ms": 0.008,
-      "b_avg_move_ms": 0.465,
-      "a_std_move_ms": 0.012,
-      "b_std_move_ms": 0.729,
-      "a_max_move_ms": 0.055,
-      "b_max_move_ms": 2.679
+      "b_avg_move_ms": 0.421,
+      "a_std_move_ms": 0.011,
+      "b_std_move_ms": 0.656,
+      "a_max_move_ms": 0.046,
+      "b_max_move_ms": 2.451
     },
     {
       "player_a": "random_0",
@@ -376,12 +376,12 @@
       "b_wins": 13,
       "winner": "medium_1",
       "forfeits": 0,
-      "a_avg_move_ms": 0.01,
-      "b_avg_move_ms": 0.457,
-      "a_std_move_ms": 0.024,
-      "b_std_move_ms": 0.729,
-      "a_max_move_ms": 0.178,
-      "b_max_move_ms": 2.674
+      "a_avg_move_ms": 0.011,
+      "b_avg_move_ms": 0.415,
+      "a_std_move_ms": 0.025,
+      "b_std_move_ms": 0.665,
+      "a_max_move_ms": 0.182,
+      "b_max_move_ms": 2.482
     },
     {
       "player_a": "random_0",
@@ -393,11 +393,11 @@
       "winner": "hard_0",
       "forfeits": 0,
       "a_avg_move_ms": 0.01,
-      "b_avg_move_ms": 118.067,
-      "a_std_move_ms": 0.026,
-      "b_std_move_ms": 340.08,
-      "a_max_move_ms": 0.219,
-      "b_max_move_ms": 1522.87
+      "b_avg_move_ms": 98.732,
+      "a_std_move_ms": 0.025,
+      "b_std_move_ms": 284.212,
+      "a_max_move_ms": 0.205,
+      "b_max_move_ms": 1272.23
     },
     {
       "player_a": "random_0",
@@ -409,11 +409,11 @@
       "winner": "hard_1",
       "forfeits": 0,
       "a_avg_move_ms": 0.008,
-      "b_avg_move_ms": 122.074,
+      "b_avg_move_ms": 101.218,
       "a_std_move_ms": 0.011,
-      "b_std_move_ms": 340.773,
-      "a_max_move_ms": 0.055,
-      "b_max_move_ms": 1528.679
+      "b_std_move_ms": 282.722,
+      "a_max_move_ms": 0.047,
+      "b_max_move_ms": 1272.98
     },
     {
       "player_a": "random_0",
@@ -425,11 +425,11 @@
       "winner": "NimSumBot_0",
       "forfeits": 0,
       "a_avg_move_ms": 0.009,
-      "b_avg_move_ms": 0.014,
-      "a_std_move_ms": 0.018,
-      "b_std_move_ms": 0.016,
-      "a_max_move_ms": 0.15,
-      "b_max_move_ms": 0.083
+      "b_avg_move_ms": 0.015,
+      "a_std_move_ms": 0.019,
+      "b_std_move_ms": 0.019,
+      "a_max_move_ms": 0.155,
+      "b_max_move_ms": 0.095
     },
     {
       "player_a": "random_0",
@@ -440,12 +440,12 @@
       "b_wins": 10,
       "winner": "LuciaBot_0",
       "forfeits": 0,
-      "a_avg_move_ms": 0.015,
-      "b_avg_move_ms": 0.004,
-      "a_std_move_ms": 0.028,
-      "b_std_move_ms": 0.006,
-      "a_max_move_ms": 0.207,
-      "b_max_move_ms": 0.042
+      "a_avg_move_ms": 0.014,
+      "b_avg_move_ms": 0.003,
+      "a_std_move_ms": 0.024,
+      "b_std_move_ms": 0.002,
+      "a_max_move_ms": 0.169,
+      "b_max_move_ms": 0.008
     },
     {
       "player_a": "random_0",
@@ -456,11 +456,11 @@
       "b_wins": 18,
       "winner": "XorMaster_0",
       "forfeits": 0,
-      "a_avg_move_ms": 0.01,
-      "b_avg_move_ms": 0.006,
-      "a_std_move_ms": 0.014,
-      "b_std_move_ms": 0.013,
-      "a_max_move_ms": 0.05,
+      "a_avg_move_ms": 0.009,
+      "b_avg_move_ms": 0.007,
+      "a_std_move_ms": 0.013,
+      "b_std_move_ms": 0.014,
+      "a_max_move_ms": 0.047,
       "b_max_move_ms": 0.12
     },
     {
@@ -474,10 +474,10 @@
       "forfeits": 0,
       "a_avg_move_ms": 0.011,
       "b_avg_move_ms": 0.006,
-      "a_std_move_ms": 0.022,
-      "b_std_move_ms": 0.008,
-      "a_max_move_ms": 0.188,
-      "b_max_move_ms": 0.033
+      "a_std_move_ms": 0.023,
+      "b_std_move_ms": 0.01,
+      "a_max_move_ms": 0.195,
+      "b_max_move_ms": 0.045
     },
     {
       "player_a": "random_0",
@@ -490,10 +490,10 @@
       "forfeits": 0,
       "a_avg_move_ms": 0.02,
       "b_avg_move_ms": 0.005,
-      "a_std_move_ms": 0.095,
-      "b_std_move_ms": 0.007,
-      "a_max_move_ms": 0.906,
-      "b_max_move_ms": 0.052
+      "a_std_move_ms": 0.101,
+      "b_std_move_ms": 0.008,
+      "a_max_move_ms": 0.96,
+      "b_max_move_ms": 0.05
     },
     {
       "player_a": "random_1",
@@ -506,10 +506,10 @@
       "forfeits": 0,
       "a_avg_move_ms": 0.013,
       "b_avg_move_ms": 0.004,
-      "a_std_move_ms": 0.015,
-      "b_std_move_ms": 0.004,
-      "a_max_move_ms": 0.048,
-      "b_max_move_ms": 0.012
+      "a_std_move_ms": 0.016,
+      "b_std_move_ms": 0.005,
+      "a_max_move_ms": 0.055,
+      "b_max_move_ms": 0.027
     },
     {
       "player_a": "random_1",
@@ -520,12 +520,12 @@
       "b_wins": 12,
       "winner": "easy_1",
       "forfeits": 0,
-      "a_avg_move_ms": 0.012,
+      "a_avg_move_ms": 0.013,
       "b_avg_move_ms": 0.004,
-      "a_std_move_ms": 0.014,
+      "a_std_move_ms": 0.016,
       "b_std_move_ms": 0.004,
-      "a_max_move_ms": 0.046,
-      "b_max_move_ms": 0.012
+      "a_max_move_ms": 0.07,
+      "b_max_move_ms": 0.014
     },
     {
       "player_a": "random_1",
@@ -536,12 +536,12 @@
       "b_wins": 10,
       "winner": "medium_0",
       "forfeits": 0,
-      "a_avg_move_ms": 0.008,
-      "b_avg_move_ms": 0.426,
-      "a_std_move_ms": 0.011,
-      "b_std_move_ms": 0.674,
-      "a_max_move_ms": 0.044,
-      "b_max_move_ms": 2.662
+      "a_avg_move_ms": 0.009,
+      "b_avg_move_ms": 0.382,
+      "a_std_move_ms": 0.014,
+      "b_std_move_ms": 0.614,
+      "a_max_move_ms": 0.066,
+      "b_max_move_ms": 2.751
     },
     {
       "player_a": "random_1",
@@ -553,43 +553,43 @@
       "winner": "medium_1",
       "forfeits": 0,
       "a_avg_move_ms": 0.008,
-      "b_avg_move_ms": 0.421,
+      "b_avg_move_ms": 0.375,
       "a_std_move_ms": 0.012,
-      "b_std_move_ms": 0.678,
-      "a_max_move_ms": 0.049,
-      "b_max_move_ms": 2.748
+      "b_std_move_ms": 0.594,
+      "a_max_move_ms": 0.051,
+      "b_max_move_ms": 2.37
     },
     {
       "player_a": "random_1",
       "player_b": "hard_0",
       "phase": "round-robin",
       "games": 18,
-      "a_wins": 1,
-      "b_wins": 17,
+      "a_wins": 0,
+      "b_wins": 18,
       "winner": "hard_0",
-      "forfeits": 1,
+      "forfeits": 0,
       "a_avg_move_ms": 0.008,
-      "b_avg_move_ms": 104.42,
+      "b_avg_move_ms": 87.12,
       "a_std_move_ms": 0.011,
-      "b_std_move_ms": 314.831,
-      "a_max_move_ms": 0.055,
-      "b_max_move_ms": 1538.243
+      "b_std_move_ms": 264.076,
+      "a_max_move_ms": 0.052,
+      "b_max_move_ms": 1345.987
     },
     {
       "player_a": "random_1",
       "player_b": "hard_1",
       "phase": "round-robin",
       "games": 18,
-      "a_wins": 1,
-      "b_wins": 17,
+      "a_wins": 0,
+      "b_wins": 18,
       "winner": "hard_1",
-      "forfeits": 1,
-      "a_avg_move_ms": 0.008,
-      "b_avg_move_ms": 99.755,
-      "a_std_move_ms": 0.012,
-      "b_std_move_ms": 310.059,
+      "forfeits": 0,
+      "a_avg_move_ms": 0.007,
+      "b_avg_move_ms": 87.046,
+      "a_std_move_ms": 0.01,
+      "b_std_move_ms": 259.975,
       "a_max_move_ms": 0.048,
-      "b_max_move_ms": 1515.695
+      "b_max_move_ms": 1305.307
     },
     {
       "player_a": "random_1",
@@ -601,11 +601,11 @@
       "winner": "NimSumBot_0",
       "forfeits": 0,
       "a_avg_move_ms": 0.009,
-      "b_avg_move_ms": 0.02,
-      "a_std_move_ms": 0.013,
-      "b_std_move_ms": 0.034,
-      "a_max_move_ms": 0.07,
-      "b_max_move_ms": 0.219
+      "b_avg_move_ms": 0.016,
+      "a_std_move_ms": 0.024,
+      "b_std_move_ms": 0.027,
+      "a_max_move_ms": 0.22,
+      "b_max_move_ms": 0.209
     },
     {
       "player_a": "random_1",
@@ -618,9 +618,9 @@
       "forfeits": 0,
       "a_avg_move_ms": 0.015,
       "b_avg_move_ms": 0.003,
-      "a_std_move_ms": 0.028,
-      "b_std_move_ms": 0.003,
-      "a_max_move_ms": 0.205,
+      "a_std_move_ms": 0.03,
+      "b_std_move_ms": 0.002,
+      "a_max_move_ms": 0.228,
       "b_max_move_ms": 0.01
     },
     {
@@ -632,12 +632,12 @@
       "b_wins": 18,
       "winner": "XorMaster_0",
       "forfeits": 0,
-      "a_avg_move_ms": 0.011,
-      "b_avg_move_ms": 0.005,
-      "a_std_move_ms": 0.023,
-      "b_std_move_ms": 0.007,
-      "a_max_move_ms": 0.201,
-      "b_max_move_ms": 0.049
+      "a_avg_move_ms": 0.01,
+      "b_avg_move_ms": 0.006,
+      "a_std_move_ms": 0.022,
+      "b_std_move_ms": 0.009,
+      "a_max_move_ms": 0.2,
+      "b_max_move_ms": 0.052
     },
     {
       "player_a": "random_1",
@@ -648,12 +648,12 @@
       "b_wins": 18,
       "winner": "DanielaBot_0",
       "forfeits": 0,
-      "a_avg_move_ms": 0.01,
+      "a_avg_move_ms": 0.008,
       "b_avg_move_ms": 0.006,
-      "a_std_move_ms": 0.014,
+      "a_std_move_ms": 0.012,
       "b_std_move_ms": 0.008,
-      "a_max_move_ms": 0.058,
-      "b_max_move_ms": 0.03
+      "a_max_move_ms": 0.045,
+      "b_max_move_ms": 0.034
     },
     {
       "player_a": "random_1",
@@ -664,12 +664,12 @@
       "b_wins": 18,
       "winner": "ManuelBotUsopp_0",
       "forfeits": 0,
-      "a_avg_move_ms": 0.011,
+      "a_avg_move_ms": 0.01,
       "b_avg_move_ms": 0.005,
-      "a_std_move_ms": 0.023,
-      "b_std_move_ms": 0.015,
-      "a_max_move_ms": 0.208,
-      "b_max_move_ms": 0.15
+      "a_std_move_ms": 0.024,
+      "b_std_move_ms": 0.014,
+      "a_max_move_ms": 0.194,
+      "b_max_move_ms": 0.135
     },
     {
       "player_a": "easy_0",
@@ -680,12 +680,12 @@
       "b_wins": 9,
       "winner": "",
       "forfeits": 0,
-      "a_avg_move_ms": 0.005,
+      "a_avg_move_ms": 0.004,
       "b_avg_move_ms": 0.005,
-      "a_std_move_ms": 0.005,
-      "b_std_move_ms": 0.005,
+      "a_std_move_ms": 0.004,
+      "b_std_move_ms": 0.007,
       "a_max_move_ms": 0.015,
-      "b_max_move_ms": 0.015
+      "b_max_move_ms": 0.035
     },
     {
       "player_a": "easy_0",
@@ -696,12 +696,12 @@
       "b_wins": 18,
       "winner": "medium_0",
       "forfeits": 0,
-      "a_avg_move_ms": 0.005,
-      "b_avg_move_ms": 0.413,
+      "a_avg_move_ms": 0.004,
+      "b_avg_move_ms": 0.356,
       "a_std_move_ms": 0.003,
-      "b_std_move_ms": 0.688,
+      "b_std_move_ms": 0.588,
       "a_max_move_ms": 0.012,
-      "b_max_move_ms": 2.822
+      "b_max_move_ms": 2.454
     },
     {
       "player_a": "easy_0",
@@ -712,12 +712,12 @@
       "b_wins": 18,
       "winner": "medium_1",
       "forfeits": 0,
-      "a_avg_move_ms": 0.01,
-      "b_avg_move_ms": 0.423,
-      "a_std_move_ms": 0.035,
-      "b_std_move_ms": 0.676,
-      "a_max_move_ms": 0.234,
-      "b_max_move_ms": 2.647
+      "a_avg_move_ms": 0.009,
+      "b_avg_move_ms": 0.37,
+      "a_std_move_ms": 0.032,
+      "b_std_move_ms": 0.585,
+      "a_max_move_ms": 0.212,
+      "b_max_move_ms": 2.276
     },
     {
       "player_a": "easy_0",
@@ -728,12 +728,12 @@
       "b_wins": 18,
       "winner": "hard_0",
       "forfeits": 0,
-      "a_avg_move_ms": 0.006,
-      "b_avg_move_ms": 106.458,
+      "a_avg_move_ms": 0.005,
+      "b_avg_move_ms": 91.587,
       "a_std_move_ms": 0.003,
-      "b_std_move_ms": 333.868,
-      "a_max_move_ms": 0.017,
-      "b_max_move_ms": 1524.012
+      "b_std_move_ms": 286.729,
+      "a_max_move_ms": 0.016,
+      "b_max_move_ms": 1323.981
     },
     {
       "player_a": "easy_0",
@@ -744,12 +744,12 @@
       "b_wins": 18,
       "winner": "hard_1",
       "forfeits": 0,
-      "a_avg_move_ms": 0.006,
-      "b_avg_move_ms": 111.771,
-      "a_std_move_ms": 0.004,
-      "b_std_move_ms": 341.364,
-      "a_max_move_ms": 0.024,
-      "b_max_move_ms": 1521.61
+      "a_avg_move_ms": 0.005,
+      "b_avg_move_ms": 93.189,
+      "a_std_move_ms": 0.003,
+      "b_std_move_ms": 285.735,
+      "a_max_move_ms": 0.011,
+      "b_max_move_ms": 1288.595
     },
     {
       "player_a": "easy_0",
@@ -763,9 +763,9 @@
       "a_avg_move_ms": 0.006,
       "b_avg_move_ms": 0.024,
       "a_std_move_ms": 0.005,
-      "b_std_move_ms": 0.037,
-      "a_max_move_ms": 0.026,
-      "b_max_move_ms": 0.256
+      "b_std_move_ms": 0.038,
+      "a_max_move_ms": 0.03,
+      "b_max_move_ms": 0.259
     },
     {
       "player_a": "easy_0",
@@ -776,12 +776,12 @@
       "b_wins": 9,
       "winner": "",
       "forfeits": 0,
-      "a_avg_move_ms": 0.007,
-      "b_avg_move_ms": 0.005,
-      "a_std_move_ms": 0.005,
-      "b_std_move_ms": 0.003,
-      "a_max_move_ms": 0.017,
-      "b_max_move_ms": 0.009
+      "a_avg_move_ms": 0.006,
+      "b_avg_move_ms": 0.004,
+      "a_std_move_ms": 0.004,
+      "b_std_move_ms": 0.002,
+      "a_max_move_ms": 0.013,
+      "b_max_move_ms": 0.007
     },
     {
       "player_a": "easy_0",
@@ -792,12 +792,12 @@
       "b_wins": 18,
       "winner": "XorMaster_0",
       "forfeits": 0,
-      "a_avg_move_ms": 0.006,
-      "b_avg_move_ms": 0.006,
-      "a_std_move_ms": 0.005,
-      "b_std_move_ms": 0.007,
-      "a_max_move_ms": 0.017,
-      "b_max_move_ms": 0.036
+      "a_avg_move_ms": 0.005,
+      "b_avg_move_ms": 0.007,
+      "a_std_move_ms": 0.004,
+      "b_std_move_ms": 0.008,
+      "a_max_move_ms": 0.012,
+      "b_max_move_ms": 0.03
     },
     {
       "player_a": "easy_0",
@@ -810,10 +810,10 @@
       "forfeits": 0,
       "a_avg_move_ms": 0.006,
       "b_avg_move_ms": 0.008,
-      "a_std_move_ms": 0.005,
-      "b_std_move_ms": 0.01,
-      "a_max_move_ms": 0.016,
-      "b_max_move_ms": 0.045
+      "a_std_move_ms": 0.007,
+      "b_std_move_ms": 0.009,
+      "a_max_move_ms": 0.048,
+      "b_max_move_ms": 0.028
     },
     {
       "player_a": "easy_0",
@@ -828,8 +828,8 @@
       "b_avg_move_ms": 0.005,
       "a_std_move_ms": 0.005,
       "b_std_move_ms": 0.005,
-      "a_max_move_ms": 0.015,
-      "b_max_move_ms": 0.016
+      "a_max_move_ms": 0.016,
+      "b_max_move_ms": 0.017
     },
     {
       "player_a": "easy_1",
@@ -840,12 +840,12 @@
       "b_wins": 18,
       "winner": "medium_0",
       "forfeits": 0,
-      "a_avg_move_ms": 0.004,
-      "b_avg_move_ms": 0.427,
-      "a_std_move_ms": 0.003,
-      "b_std_move_ms": 0.681,
-      "a_max_move_ms": 0.013,
-      "b_max_move_ms": 2.666
+      "a_avg_move_ms": 0.005,
+      "b_avg_move_ms": 0.396,
+      "a_std_move_ms": 0.004,
+      "b_std_move_ms": 0.644,
+      "a_max_move_ms": 0.015,
+      "b_max_move_ms": 2.858
     },
     {
       "player_a": "easy_1",
@@ -857,11 +857,11 @@
       "winner": "medium_1",
       "forfeits": 0,
       "a_avg_move_ms": 0.004,
-      "b_avg_move_ms": 0.43,
+      "b_avg_move_ms": 0.377,
       "a_std_move_ms": 0.003,
-      "b_std_move_ms": 0.712,
-      "a_max_move_ms": 0.011,
-      "b_max_move_ms": 2.832
+      "b_std_move_ms": 0.62,
+      "a_max_move_ms": 0.013,
+      "b_max_move_ms": 2.434
     },
     {
       "player_a": "easy_1",
@@ -872,12 +872,12 @@
       "b_wins": 18,
       "winner": "hard_0",
       "forfeits": 0,
-      "a_avg_move_ms": 0.005,
-      "b_avg_move_ms": 106.692,
+      "a_avg_move_ms": 0.006,
+      "b_avg_move_ms": 90.716,
       "a_std_move_ms": 0.003,
-      "b_std_move_ms": 334.091,
-      "a_max_move_ms": 0.013,
-      "b_max_move_ms": 1528.293
+      "b_std_move_ms": 283.863,
+      "a_max_move_ms": 0.014,
+      "b_max_move_ms": 1302.898
     },
     {
       "player_a": "easy_1",
@@ -889,11 +889,11 @@
       "winner": "hard_1",
       "forfeits": 0,
       "a_avg_move_ms": 0.006,
-      "b_avg_move_ms": 111.301,
-      "a_std_move_ms": 0.005,
-      "b_std_move_ms": 340.721,
-      "a_max_move_ms": 0.038,
-      "b_max_move_ms": 1519.264
+      "b_avg_move_ms": 93.386,
+      "a_std_move_ms": 0.003,
+      "b_std_move_ms": 287.747,
+      "a_max_move_ms": 0.014,
+      "b_max_move_ms": 1301.613
     },
     {
       "player_a": "easy_1",
@@ -906,9 +906,9 @@
       "forfeits": 0,
       "a_avg_move_ms": 0.009,
       "b_avg_move_ms": 0.024,
-      "a_std_move_ms": 0.026,
+      "a_std_move_ms": 0.025,
       "b_std_move_ms": 0.031,
-      "a_max_move_ms": 0.202,
+      "a_max_move_ms": 0.193,
       "b_max_move_ms": 0.171
     },
     {
@@ -920,12 +920,12 @@
       "b_wins": 9,
       "winner": "",
       "forfeits": 0,
-      "a_avg_move_ms": 0.008,
-      "b_avg_move_ms": 0.005,
-      "a_std_move_ms": 0.008,
-      "b_std_move_ms": 0.005,
-      "a_max_move_ms": 0.046,
-      "b_max_move_ms": 0.03
+      "a_avg_move_ms": 0.007,
+      "b_avg_move_ms": 0.004,
+      "a_std_move_ms": 0.005,
+      "b_std_move_ms": 0.002,
+      "a_max_move_ms": 0.02,
+      "b_max_move_ms": 0.007
     },
     {
       "player_a": "easy_1",
@@ -937,11 +937,11 @@
       "winner": "XorMaster_0",
       "forfeits": 0,
       "a_avg_move_ms": 0.006,
-      "b_avg_move_ms": 0.009,
+      "b_avg_move_ms": 0.011,
       "a_std_move_ms": 0.005,
-      "b_std_move_ms": 0.024,
-      "a_max_move_ms": 0.015,
-      "b_max_move_ms": 0.192
+      "b_std_move_ms": 0.028,
+      "a_max_move_ms": 0.017,
+      "b_max_move_ms": 0.226
     },
     {
       "player_a": "easy_1",
@@ -952,12 +952,12 @@
       "b_wins": 18,
       "winner": "DanielaBot_0",
       "forfeits": 0,
-      "a_avg_move_ms": 0.006,
-      "b_avg_move_ms": 0.009,
-      "a_std_move_ms": 0.005,
-      "b_std_move_ms": 0.01,
-      "a_max_move_ms": 0.018,
-      "b_max_move_ms": 0.042
+      "a_avg_move_ms": 0.007,
+      "b_avg_move_ms": 0.008,
+      "a_std_move_ms": 0.008,
+      "b_std_move_ms": 0.009,
+      "a_max_move_ms": 0.048,
+      "b_max_move_ms": 0.027
     },
     {
       "player_a": "easy_1",
@@ -969,11 +969,11 @@
       "winner": "ManuelBotUsopp_0",
       "forfeits": 0,
       "a_avg_move_ms": 0.006,
-      "b_avg_move_ms": 0.005,
+      "b_avg_move_ms": 0.004,
       "a_std_move_ms": 0.005,
-      "b_std_move_ms": 0.005,
-      "a_max_move_ms": 0.015,
-      "b_max_move_ms": 0.018
+      "b_std_move_ms": 0.004,
+      "a_max_move_ms": 0.019,
+      "b_max_move_ms": 0.017
     },
     {
       "player_a": "medium_0",
@@ -984,12 +984,12 @@
       "b_wins": 9,
       "winner": "",
       "forfeits": 0,
-      "a_avg_move_ms": 0.362,
-      "b_avg_move_ms": 0.377,
-      "a_std_move_ms": 0.656,
-      "b_std_move_ms": 0.688,
-      "a_max_move_ms": 2.786,
-      "b_max_move_ms": 2.888
+      "a_avg_move_ms": 0.315,
+      "b_avg_move_ms": 0.33,
+      "a_std_move_ms": 0.568,
+      "b_std_move_ms": 0.601,
+      "a_max_move_ms": 2.369,
+      "b_max_move_ms": 2.517
     },
     {
       "player_a": "medium_0",
@@ -1000,12 +1000,12 @@
       "b_wins": 18,
       "winner": "hard_0",
       "forfeits": 0,
-      "a_avg_move_ms": 0.387,
-      "b_avg_move_ms": 91.565,
-      "a_std_move_ms": 0.618,
-      "b_std_move_ms": 310.983,
-      "a_max_move_ms": 2.686,
-      "b_max_move_ms": 1515.007
+      "a_avg_move_ms": 0.338,
+      "b_avg_move_ms": 77.031,
+      "a_std_move_ms": 0.539,
+      "b_std_move_ms": 261.853,
+      "a_max_move_ms": 2.331,
+      "b_max_move_ms": 1284.371
     },
     {
       "player_a": "medium_0",
@@ -1016,12 +1016,12 @@
       "b_wins": 18,
       "winner": "hard_1",
       "forfeits": 0,
-      "a_avg_move_ms": 0.397,
-      "b_avg_move_ms": 95.353,
-      "a_std_move_ms": 0.631,
-      "b_std_move_ms": 316.891,
-      "a_max_move_ms": 2.707,
-      "b_max_move_ms": 1512.304
+      "a_avg_move_ms": 0.343,
+      "b_avg_move_ms": 79.556,
+      "a_std_move_ms": 0.542,
+      "b_std_move_ms": 265.539,
+      "a_max_move_ms": 2.291,
+      "b_max_move_ms": 1282.587
     },
     {
       "player_a": "medium_0",
@@ -1032,12 +1032,12 @@
       "b_wins": 18,
       "winner": "NimSumBot_0",
       "forfeits": 0,
-      "a_avg_move_ms": 0.445,
-      "b_avg_move_ms": 0.016,
-      "a_std_move_ms": 0.726,
-      "b_std_move_ms": 0.019,
-      "a_max_move_ms": 2.657,
-      "b_max_move_ms": 0.068
+      "a_avg_move_ms": 0.395,
+      "b_avg_move_ms": 0.015,
+      "a_std_move_ms": 0.65,
+      "b_std_move_ms": 0.02,
+      "a_max_move_ms": 2.378,
+      "b_max_move_ms": 0.081
     },
     {
       "player_a": "medium_0",
@@ -1048,12 +1048,12 @@
       "b_wins": 0,
       "winner": "medium_0",
       "forfeits": 0,
-      "a_avg_move_ms": 0.534,
-      "b_avg_move_ms": 0.004,
-      "a_std_move_ms": 0.744,
-      "b_std_move_ms": 0.003,
-      "a_max_move_ms": 2.644,
-      "b_max_move_ms": 0.012
+      "a_avg_move_ms": 0.461,
+      "b_avg_move_ms": 0.003,
+      "a_std_move_ms": 0.636,
+      "b_std_move_ms": 0.002,
+      "a_max_move_ms": 2.27,
+      "b_max_move_ms": 0.009
     },
     {
       "player_a": "medium_0",
@@ -1064,12 +1064,12 @@
       "b_wins": 18,
       "winner": "XorMaster_0",
       "forfeits": 0,
-      "a_avg_move_ms": 0.447,
-      "b_avg_move_ms": 0.005,
-      "a_std_move_ms": 0.72,
-      "b_std_move_ms": 0.006,
-      "a_max_move_ms": 2.713,
-      "b_max_move_ms": 0.019
+      "a_avg_move_ms": 0.387,
+      "b_avg_move_ms": 0.006,
+      "a_std_move_ms": 0.617,
+      "b_std_move_ms": 0.008,
+      "a_max_move_ms": 2.329,
+      "b_max_move_ms": 0.026
     },
     {
       "player_a": "medium_0",
@@ -1080,12 +1080,12 @@
       "b_wins": 18,
       "winner": "DanielaBot_0",
       "forfeits": 0,
-      "a_avg_move_ms": 0.445,
-      "b_avg_move_ms": 0.006,
-      "a_std_move_ms": 0.717,
-      "b_std_move_ms": 0.008,
-      "a_max_move_ms": 2.767,
-      "b_max_move_ms": 0.023
+      "a_avg_move_ms": 0.386,
+      "b_avg_move_ms": 0.007,
+      "a_std_move_ms": 0.618,
+      "b_std_move_ms": 0.009,
+      "a_max_move_ms": 2.261,
+      "b_max_move_ms": 0.031
     },
     {
       "player_a": "medium_0",
@@ -1096,12 +1096,12 @@
       "b_wins": 18,
       "winner": "ManuelBotUsopp_0",
       "forfeits": 0,
-      "a_avg_move_ms": 0.499,
-      "b_avg_move_ms": 0.005,
-      "a_std_move_ms": 0.744,
+      "a_avg_move_ms": 0.429,
+      "b_avg_move_ms": 0.004,
+      "a_std_move_ms": 0.642,
       "b_std_move_ms": 0.004,
-      "a_max_move_ms": 2.645,
-      "b_max_move_ms": 0.014
+      "a_max_move_ms": 2.266,
+      "b_max_move_ms": 0.017
     },
     {
       "player_a": "medium_1",
@@ -1112,12 +1112,12 @@
       "b_wins": 18,
       "winner": "hard_0",
       "forfeits": 0,
-      "a_avg_move_ms": 0.387,
-      "b_avg_move_ms": 91.493,
-      "a_std_move_ms": 0.627,
-      "b_std_move_ms": 310.902,
-      "a_max_move_ms": 2.704,
-      "b_max_move_ms": 1512.153
+      "a_avg_move_ms": 0.335,
+      "b_avg_move_ms": 76.129,
+      "a_std_move_ms": 0.531,
+      "b_std_move_ms": 259.245,
+      "a_max_move_ms": 2.248,
+      "b_max_move_ms": 1296.06
     },
     {
       "player_a": "medium_1",
@@ -1128,12 +1128,12 @@
       "b_wins": 18,
       "winner": "hard_1",
       "forfeits": 0,
-      "a_avg_move_ms": 0.39,
-      "b_avg_move_ms": 95.33,
-      "a_std_move_ms": 0.625,
-      "b_std_move_ms": 317.785,
-      "a_max_move_ms": 2.694,
-      "b_max_move_ms": 1524.351
+      "a_avg_move_ms": 0.35,
+      "b_avg_move_ms": 80.206,
+      "a_std_move_ms": 0.551,
+      "b_std_move_ms": 266.532,
+      "a_max_move_ms": 2.333,
+      "b_max_move_ms": 1277.18
     },
     {
       "player_a": "medium_1",
@@ -1144,12 +1144,12 @@
       "b_wins": 18,
       "winner": "NimSumBot_0",
       "forfeits": 0,
-      "a_avg_move_ms": 0.439,
+      "a_avg_move_ms": 0.387,
       "b_avg_move_ms": 0.016,
-      "a_std_move_ms": 0.71,
-      "b_std_move_ms": 0.019,
-      "a_max_move_ms": 2.63,
-      "b_max_move_ms": 0.075
+      "a_std_move_ms": 0.615,
+      "b_std_move_ms": 0.021,
+      "a_max_move_ms": 2.333,
+      "b_max_move_ms": 0.081
     },
     {
       "player_a": "medium_1",
@@ -1160,12 +1160,12 @@
       "b_wins": 0,
       "winner": "medium_1",
       "forfeits": 0,
-      "a_avg_move_ms": 0.533,
-      "b_avg_move_ms": 0.004,
-      "a_std_move_ms": 0.735,
-      "b_std_move_ms": 0.003,
-      "a_max_move_ms": 2.606,
-      "b_max_move_ms": 0.01
+      "a_avg_move_ms": 0.466,
+      "b_avg_move_ms": 0.003,
+      "a_std_move_ms": 0.63,
+      "b_std_move_ms": 0.002,
+      "a_max_move_ms": 2.271,
+      "b_max_move_ms": 0.007
     },
     {
       "player_a": "medium_1",
@@ -1176,12 +1176,12 @@
       "b_wins": 18,
       "winner": "XorMaster_0",
       "forfeits": 0,
-      "a_avg_move_ms": 0.441,
-      "b_avg_move_ms": 0.005,
-      "a_std_move_ms": 0.709,
-      "b_std_move_ms": 0.006,
-      "a_max_move_ms": 2.611,
-      "b_max_move_ms": 0.018
+      "a_avg_move_ms": 0.376,
+      "b_avg_move_ms": 0.006,
+      "a_std_move_ms": 0.605,
+      "b_std_move_ms": 0.008,
+      "a_max_move_ms": 2.234,
+      "b_max_move_ms": 0.042
     },
     {
       "player_a": "medium_1",
@@ -1192,12 +1192,12 @@
       "b_wins": 18,
       "winner": "DanielaBot_0",
       "forfeits": 0,
-      "a_avg_move_ms": 0.445,
-      "b_avg_move_ms": 0.007,
-      "a_std_move_ms": 0.72,
-      "b_std_move_ms": 0.008,
-      "a_max_move_ms": 2.669,
-      "b_max_move_ms": 0.027
+      "a_avg_move_ms": 0.374,
+      "b_avg_move_ms": 0.006,
+      "a_std_move_ms": 0.601,
+      "b_std_move_ms": 0.009,
+      "a_max_move_ms": 2.239,
+      "b_max_move_ms": 0.045
     },
     {
       "player_a": "medium_1",
@@ -1208,12 +1208,12 @@
       "b_wins": 18,
       "winner": "ManuelBotUsopp_0",
       "forfeits": 0,
-      "a_avg_move_ms": 0.443,
-      "b_avg_move_ms": 0.004,
-      "a_std_move_ms": 0.719,
-      "b_std_move_ms": 0.004,
-      "a_max_move_ms": 2.656,
-      "b_max_move_ms": 0.013
+      "a_avg_move_ms": 0.37,
+      "b_avg_move_ms": 0.005,
+      "a_std_move_ms": 0.596,
+      "b_std_move_ms": 0.005,
+      "a_max_move_ms": 2.215,
+      "b_max_move_ms": 0.017
     },
     {
       "player_a": "hard_0",
@@ -1224,12 +1224,12 @@
       "b_wins": 9,
       "winner": "",
       "forfeits": 0,
-      "a_avg_move_ms": 88.782,
-      "b_avg_move_ms": 88.992,
-      "a_std_move_ms": 299.221,
-      "b_std_move_ms": 298.48,
-      "a_max_move_ms": 1530.96,
-      "b_max_move_ms": 1530.05
+      "a_avg_move_ms": 72.566,
+      "b_avg_move_ms": 72.635,
+      "a_std_move_ms": 243.903,
+      "b_std_move_ms": 243.551,
+      "a_max_move_ms": 1241.525,
+      "b_max_move_ms": 1247.073
     },
     {
       "player_a": "hard_0",
@@ -1240,12 +1240,12 @@
       "b_wins": 12,
       "winner": "NimSumBot_0",
       "forfeits": 0,
-      "a_avg_move_ms": 98.63,
+      "a_avg_move_ms": 81.199,
       "b_avg_move_ms": 0.017,
-      "a_std_move_ms": 337.277,
-      "b_std_move_ms": 0.027,
-      "a_max_move_ms": 1542.002,
-      "b_max_move_ms": 0.235
+      "a_std_move_ms": 277.383,
+      "b_std_move_ms": 0.03,
+      "a_max_move_ms": 1272.801,
+      "b_max_move_ms": 0.262
     },
     {
       "player_a": "hard_0",
@@ -1256,12 +1256,12 @@
       "b_wins": 0,
       "winner": "hard_0",
       "forfeits": 0,
-      "a_avg_move_ms": 135.071,
-      "b_avg_move_ms": 0.004,
-      "a_std_move_ms": 363.312,
-      "b_std_move_ms": 0.004,
-      "a_max_move_ms": 1543.313,
-      "b_max_move_ms": 0.016
+      "a_avg_move_ms": 115.955,
+      "b_avg_move_ms": 0.003,
+      "a_std_move_ms": 312.296,
+      "b_std_move_ms": 0.003,
+      "a_max_move_ms": 1346.108,
+      "b_max_move_ms": 0.008
     },
     {
       "player_a": "hard_0",
@@ -1272,12 +1272,12 @@
       "b_wins": 12,
       "winner": "XorMaster_0",
       "forfeits": 0,
-      "a_avg_move_ms": 94.045,
-      "b_avg_move_ms": 0.006,
-      "a_std_move_ms": 327.887,
-      "b_std_move_ms": 0.007,
-      "a_max_move_ms": 1529.454,
-      "b_max_move_ms": 0.027
+      "a_avg_move_ms": 81.731,
+      "b_avg_move_ms": 0.007,
+      "a_std_move_ms": 285.756,
+      "b_std_move_ms": 0.01,
+      "a_max_move_ms": 1366.667,
+      "b_max_move_ms": 0.043
     },
     {
       "player_a": "hard_0",
@@ -1288,12 +1288,12 @@
       "b_wins": 12,
       "winner": "DanielaBot_0",
       "forfeits": 0,
-      "a_avg_move_ms": 93.516,
-      "b_avg_move_ms": 0.007,
-      "a_std_move_ms": 326.403,
-      "b_std_move_ms": 0.009,
-      "a_max_move_ms": 1513.474,
-      "b_max_move_ms": 0.05
+      "a_avg_move_ms": 81.323,
+      "b_avg_move_ms": 0.006,
+      "a_std_move_ms": 284.321,
+      "b_std_move_ms": 0.008,
+      "a_max_move_ms": 1340.146,
+      "b_max_move_ms": 0.029
     },
     {
       "player_a": "hard_0",
@@ -1304,12 +1304,12 @@
       "b_wins": 12,
       "winner": "ManuelBotUsopp_0",
       "forfeits": 0,
-      "a_avg_move_ms": 98.233,
+      "a_avg_move_ms": 84.848,
       "b_avg_move_ms": 0.007,
-      "a_std_move_ms": 335.567,
+      "a_std_move_ms": 290.321,
       "b_std_move_ms": 0.007,
-      "a_max_move_ms": 1536.224,
-      "b_max_move_ms": 0.041
+      "a_max_move_ms": 1318.013,
+      "b_max_move_ms": 0.04
     },
     {
       "player_a": "hard_1",
@@ -1320,12 +1320,12 @@
       "b_wins": 12,
       "winner": "NimSumBot_0",
       "forfeits": 0,
-      "a_avg_move_ms": 95.443,
+      "a_avg_move_ms": 82.325,
       "b_avg_move_ms": 0.017,
-      "a_std_move_ms": 330.153,
-      "b_std_move_ms": 0.027,
-      "a_max_move_ms": 1537.994,
-      "b_max_move_ms": 0.237
+      "a_std_move_ms": 284.904,
+      "b_std_move_ms": 0.028,
+      "a_max_move_ms": 1350.573,
+      "b_max_move_ms": 0.243
     },
     {
       "player_a": "hard_1",
@@ -1336,12 +1336,12 @@
       "b_wins": 0,
       "winner": "hard_1",
       "forfeits": 0,
-      "a_avg_move_ms": 139.5,
-      "b_avg_move_ms": 0.005,
-      "a_std_move_ms": 368.441,
-      "b_std_move_ms": 0.005,
-      "a_max_move_ms": 1542.516,
-      "b_max_move_ms": 0.029
+      "a_avg_move_ms": 117.883,
+      "b_avg_move_ms": 0.003,
+      "a_std_move_ms": 311.52,
+      "b_std_move_ms": 0.002,
+      "a_max_move_ms": 1302.339,
+      "b_max_move_ms": 0.009
     },
     {
       "player_a": "hard_1",
@@ -1352,12 +1352,12 @@
       "b_wins": 12,
       "winner": "XorMaster_0",
       "forfeits": 0,
-      "a_avg_move_ms": 93.642,
+      "a_avg_move_ms": 79.985,
       "b_avg_move_ms": 0.006,
-      "a_std_move_ms": 326.488,
-      "b_std_move_ms": 0.007,
-      "a_max_move_ms": 1530.353,
-      "b_max_move_ms": 0.03
+      "a_std_move_ms": 279.268,
+      "b_std_move_ms": 0.009,
+      "a_max_move_ms": 1332.801,
+      "b_max_move_ms": 0.033
     },
     {
       "player_a": "hard_1",
@@ -1368,12 +1368,12 @@
       "b_wins": 12,
       "winner": "DanielaBot_0",
       "forfeits": 0,
-      "a_avg_move_ms": 93.3,
+      "a_avg_move_ms": 78.365,
       "b_avg_move_ms": 0.006,
-      "a_std_move_ms": 325.329,
-      "b_std_move_ms": 0.007,
-      "a_max_move_ms": 1517.719,
-      "b_max_move_ms": 0.027
+      "a_std_move_ms": 272.649,
+      "b_std_move_ms": 0.008,
+      "a_max_move_ms": 1280.451,
+      "b_max_move_ms": 0.029
     },
     {
       "player_a": "hard_1",
@@ -1384,12 +1384,12 @@
       "b_wins": 12,
       "winner": "ManuelBotUsopp_0",
       "forfeits": 0,
-      "a_avg_move_ms": 95.129,
+      "a_avg_move_ms": 81.098,
       "b_avg_move_ms": 0.007,
-      "a_std_move_ms": 329.228,
-      "b_std_move_ms": 0.007,
-      "a_max_move_ms": 1530.045,
-      "b_max_move_ms": 0.035
+      "a_std_move_ms": 280.811,
+      "b_std_move_ms": 0.008,
+      "a_max_move_ms": 1311.366,
+      "b_max_move_ms": 0.044
     },
     {
       "player_a": "NimSumBot_0",
@@ -1400,12 +1400,12 @@
       "b_wins": 0,
       "winner": "NimSumBot_0",
       "forfeits": 0,
-      "a_avg_move_ms": 0.027,
-      "b_avg_move_ms": 0.003,
-      "a_std_move_ms": 0.037,
-      "b_std_move_ms": 0.003,
-      "a_max_move_ms": 0.219,
-      "b_max_move_ms": 0.009
+      "a_avg_move_ms": 0.028,
+      "b_avg_move_ms": 0.002,
+      "a_std_move_ms": 0.041,
+      "b_std_move_ms": 0.002,
+      "a_max_move_ms": 0.234,
+      "b_max_move_ms": 0.008
     },
     {
       "player_a": "NimSumBot_0",
@@ -1416,12 +1416,12 @@
       "b_wins": 9,
       "winner": "",
       "forfeits": 0,
-      "a_avg_move_ms": 0.024,
+      "a_avg_move_ms": 0.022,
       "b_avg_move_ms": 0.003,
-      "a_std_move_ms": 0.08,
-      "b_std_move_ms": 0.005,
-      "a_max_move_ms": 1.099,
-      "b_max_move_ms": 0.022
+      "a_std_move_ms": 0.077,
+      "b_std_move_ms": 0.006,
+      "a_max_move_ms": 1.046,
+      "b_max_move_ms": 0.027
     },
     {
       "player_a": "NimSumBot_0",
@@ -1432,12 +1432,12 @@
       "b_wins": 9,
       "winner": "",
       "forfeits": 0,
-      "a_avg_move_ms": 0.02,
-      "b_avg_move_ms": 0.003,
-      "a_std_move_ms": 0.028,
-      "b_std_move_ms": 0.005,
-      "a_max_move_ms": 0.219,
-      "b_max_move_ms": 0.029
+      "a_avg_move_ms": 0.019,
+      "b_avg_move_ms": 0.004,
+      "a_std_move_ms": 0.031,
+      "b_std_move_ms": 0.006,
+      "a_max_move_ms": 0.248,
+      "b_max_move_ms": 0.033
     },
     {
       "player_a": "NimSumBot_0",
@@ -1448,12 +1448,12 @@
       "b_wins": 9,
       "winner": "",
       "forfeits": 0,
-      "a_avg_move_ms": 0.019,
+      "a_avg_move_ms": 0.017,
       "b_avg_move_ms": 0.009,
-      "a_std_move_ms": 0.024,
-      "b_std_move_ms": 0.018,
-      "a_max_move_ms": 0.232,
-      "b_max_move_ms": 0.16
+      "a_std_move_ms": 0.027,
+      "b_std_move_ms": 0.02,
+      "a_max_move_ms": 0.269,
+      "b_max_move_ms": 0.204
     },
     {
       "player_a": "LuciaBot_0",
@@ -1464,12 +1464,12 @@
       "b_wins": 18,
       "winner": "XorMaster_0",
       "forfeits": 0,
-      "a_avg_move_ms": 0.002,
-      "b_avg_move_ms": 0.008,
-      "a_std_move_ms": 0.001,
-      "b_std_move_ms": 0.023,
-      "a_max_move_ms": 0.006,
-      "b_max_move_ms": 0.18
+      "a_avg_move_ms": 0.003,
+      "b_avg_move_ms": 0.011,
+      "a_std_move_ms": 0.003,
+      "b_std_move_ms": 0.028,
+      "a_max_move_ms": 0.017,
+      "b_max_move_ms": 0.223
     },
     {
       "player_a": "LuciaBot_0",
@@ -1481,11 +1481,11 @@
       "winner": "DanielaBot_0",
       "forfeits": 0,
       "a_avg_move_ms": 0.002,
-      "b_avg_move_ms": 0.007,
+      "b_avg_move_ms": 0.008,
       "a_std_move_ms": 0.002,
-      "b_std_move_ms": 0.008,
-      "a_max_move_ms": 0.006,
-      "b_max_move_ms": 0.024
+      "b_std_move_ms": 0.009,
+      "a_max_move_ms": 0.008,
+      "b_max_move_ms": 0.027
     },
     {
       "player_a": "LuciaBot_0",
@@ -1497,11 +1497,11 @@
       "winner": "ManuelBotUsopp_0",
       "forfeits": 0,
       "a_avg_move_ms": 0.003,
-      "b_avg_move_ms": 0.008,
+      "b_avg_move_ms": 0.01,
       "a_std_move_ms": 0.002,
-      "b_std_move_ms": 0.021,
-      "a_max_move_ms": 0.007,
-      "b_max_move_ms": 0.17
+      "b_std_move_ms": 0.027,
+      "a_max_move_ms": 0.009,
+      "b_max_move_ms": 0.216
     },
     {
       "player_a": "XorMaster_0",
@@ -1513,11 +1513,11 @@
       "winner": "",
       "forfeits": 0,
       "a_avg_move_ms": 0.003,
-      "b_avg_move_ms": 0.005,
-      "a_std_move_ms": 0.004,
-      "b_std_move_ms": 0.015,
+      "b_avg_move_ms": 0.006,
+      "a_std_move_ms": 0.005,
+      "b_std_move_ms": 0.018,
       "a_max_move_ms": 0.025,
-      "b_max_move_ms": 0.153
+      "b_max_move_ms": 0.188
     },
     {
       "player_a": "XorMaster_0",
@@ -1528,12 +1528,12 @@
       "b_wins": 9,
       "winner": "",
       "forfeits": 0,
-      "a_avg_move_ms": 0.003,
-      "b_avg_move_ms": 0.008,
-      "a_std_move_ms": 0.005,
+      "a_avg_move_ms": 0.004,
+      "b_avg_move_ms": 0.007,
+      "a_std_move_ms": 0.006,
       "b_std_move_ms": 0.009,
-      "a_max_move_ms": 0.034,
-      "b_max_move_ms": 0.047
+      "a_max_move_ms": 0.029,
+      "b_max_move_ms": 0.052
     },
     {
       "player_a": "DanielaBot_0",
@@ -1545,11 +1545,11 @@
       "winner": "",
       "forfeits": 0,
       "a_avg_move_ms": 0.004,
-      "b_avg_move_ms": 0.009,
-      "a_std_move_ms": 0.006,
+      "b_avg_move_ms": 0.008,
+      "a_std_move_ms": 0.007,
       "b_std_move_ms": 0.015,
-      "a_max_move_ms": 0.027,
-      "b_max_move_ms": 0.171
+      "a_max_move_ms": 0.032,
+      "b_max_move_ms": 0.176
     }
   ],
   "player_stats": [
@@ -1562,12 +1562,12 @@
       "win_rate": 0.819,
       "moves_made": 1349,
       "avg_move_ms": 0.007,
-      "std_move_ms": 0.012,
-      "max_move_ms": 0.171,
-      "total_move_ms": 9.179,
-      "avg_build_ms": 0.014,
-      "std_build_ms": 0.004,
-      "max_build_ms": 0.032,
+      "std_move_ms": 0.013,
+      "max_move_ms": 0.216,
+      "total_move_ms": 9.256,
+      "avg_build_ms": 0.011,
+      "std_build_ms": 0.003,
+      "max_build_ms": 0.028,
       "opponents": [
         {
           "opponent": "DanielaBot_0",
@@ -1630,7 +1630,7 @@
           "losses": 0
         }
       ],
-      "elo": 2048.493
+      "elo": 2052.281
     },
     {
       "player": "DanielaBot_0",
@@ -1641,12 +1641,12 @@
       "win_rate": 0.819,
       "moves_made": 1374,
       "avg_move_ms": 0.006,
-      "std_move_ms": 0.009,
-      "max_move_ms": 0.153,
-      "total_move_ms": 7.675,
-      "avg_build_ms": 0.013,
-      "std_build_ms": 0.006,
-      "max_build_ms": 0.071,
+      "std_move_ms": 0.01,
+      "max_move_ms": 0.188,
+      "total_move_ms": 7.941,
+      "avg_build_ms": 0.014,
+      "std_build_ms": 0.004,
+      "max_build_ms": 0.04,
       "opponents": [
         {
           "opponent": "LuciaBot_0",
@@ -1709,7 +1709,7 @@
           "losses": 0
         }
       ],
-      "elo": 2016.665
+      "elo": 2020.639
     },
     {
       "player": "XorMaster_0",
@@ -1720,12 +1720,12 @@
       "win_rate": 0.819,
       "moves_made": 1374,
       "avg_move_ms": 0.005,
-      "std_move_ms": 0.01,
-      "max_move_ms": 0.192,
-      "total_move_ms": 6.524,
-      "avg_build_ms": 0.022,
-      "std_build_ms": 0.007,
-      "max_build_ms": 0.057,
+      "std_move_ms": 0.012,
+      "max_move_ms": 0.226,
+      "total_move_ms": 7.517,
+      "avg_build_ms": 0.011,
+      "std_build_ms": 0.003,
+      "max_build_ms": 0.029,
       "opponents": [
         {
           "opponent": "DanielaBot_0",
@@ -1788,7 +1788,7 @@
           "losses": 0
         }
       ],
-      "elo": 1978.764
+      "elo": 1982.548
     },
     {
       "player": "NimSumBot_0",
@@ -1798,13 +1798,13 @@
       "games": 216,
       "win_rate": 0.819,
       "moves_made": 1349,
-      "avg_move_ms": 0.02,
+      "avg_move_ms": 0.019,
       "std_move_ms": 0.04,
-      "max_move_ms": 1.099,
-      "total_move_ms": 26.558,
+      "max_move_ms": 1.046,
+      "total_move_ms": 25.377,
       "avg_build_ms": 0.011,
       "std_build_ms": 0.004,
-      "max_build_ms": 0.034,
+      "max_build_ms": 0.036,
       "opponents": [
         {
           "opponent": "DanielaBot_0",
@@ -1867,23 +1867,23 @@
           "losses": 0
         }
       ],
-      "elo": 1930.165
+      "elo": 1933.313
     },
     {
       "player": "hard_1",
-      "wins": 158,
-      "losses": 58,
-      "forfeits": 1,
+      "wins": 159,
+      "losses": 57,
+      "forfeits": 0,
       "games": 216,
-      "win_rate": 0.731,
-      "moves_made": 1001,
-      "avg_move_ms": 101.883,
-      "std_move_ms": 328.327,
-      "max_move_ms": 1542.516,
-      "total_move_ms": 102518.393,
-      "avg_build_ms": 0.056,
-      "std_build_ms": 0.018,
-      "max_build_ms": 0.114,
+      "win_rate": 0.736,
+      "moves_made": 1006,
+      "avg_move_ms": 86.042,
+      "std_move_ms": 276.65,
+      "max_move_ms": 1350.573,
+      "total_move_ms": 86558.609,
+      "avg_build_ms": 0.068,
+      "std_build_ms": 0.022,
+      "max_build_ms": 0.133,
       "opponents": [
         {
           "opponent": "DanielaBot_0",
@@ -1942,27 +1942,27 @@
         },
         {
           "opponent": "random_1",
-          "wins": 17,
-          "losses": 1
+          "wins": 18,
+          "losses": 0
         }
       ],
-      "elo": 1714.257
+      "elo": 1716.209
     },
     {
       "player": "hard_0",
-      "wins": 158,
-      "losses": 58,
-      "forfeits": 1,
+      "wins": 159,
+      "losses": 57,
+      "forfeits": 0,
       "games": 216,
-      "win_rate": 0.731,
-      "moves_made": 1005,
-      "avg_move_ms": 101.32,
-      "std_move_ms": 328.203,
-      "max_move_ms": 1543.313,
-      "total_move_ms": 102004.562,
-      "avg_build_ms": 0.052,
-      "std_build_ms": 0.017,
-      "max_build_ms": 0.132,
+      "win_rate": 0.736,
+      "moves_made": 1009,
+      "avg_move_ms": 85.824,
+      "std_move_ms": 278.418,
+      "max_move_ms": 1366.667,
+      "total_move_ms": 86596.618,
+      "avg_build_ms": 0.066,
+      "std_build_ms": 0.021,
+      "max_build_ms": 0.111,
       "opponents": [
         {
           "opponent": "DanielaBot_0",
@@ -2021,11 +2021,11 @@
         },
         {
           "opponent": "random_1",
-          "wins": 17,
-          "losses": 1
+          "wins": 18,
+          "losses": 0
         }
       ],
-      "elo": 1653.008
+      "elo": 1653.296
     },
     {
       "player": "medium_1",
@@ -2035,13 +2035,13 @@
       "games": 216,
       "win_rate": 0.403,
       "moves_made": 733,
-      "avg_move_ms": 0.431,
-      "std_move_ms": 0.696,
-      "max_move_ms": 2.888,
-      "total_move_ms": 316.285,
+      "avg_move_ms": 0.376,
+      "std_move_ms": 0.601,
+      "max_move_ms": 2.517,
+      "total_move_ms": 275.736,
       "avg_build_ms": 0.055,
-      "std_build_ms": 0.015,
-      "max_build_ms": 0.099,
+      "std_build_ms": 0.017,
+      "max_build_ms": 0.094,
       "opponents": [
         {
           "opponent": "DanielaBot_0",
@@ -2104,7 +2104,7 @@
           "losses": 7
         }
       ],
-      "elo": 1342.34
+      "elo": 1342.554
     },
     {
       "player": "medium_0",
@@ -2114,13 +2114,13 @@
       "games": 216,
       "win_rate": 0.398,
       "moves_made": 732,
-      "avg_move_ms": 0.437,
-      "std_move_ms": 0.697,
-      "max_move_ms": 2.822,
-      "total_move_ms": 320.074,
-      "avg_build_ms": 0.053,
-      "std_build_ms": 0.015,
-      "max_build_ms": 0.122,
+      "avg_move_ms": 0.384,
+      "std_move_ms": 0.612,
+      "max_move_ms": 2.858,
+      "total_move_ms": 281.216,
+      "avg_build_ms": 0.055,
+      "std_build_ms": 0.019,
+      "max_build_ms": 0.1,
       "opponents": [
         {
           "opponent": "DanielaBot_0",
@@ -2183,7 +2183,7 @@
           "losses": 8
         }
       ],
-      "elo": 1292.186
+      "elo": 1291.316
     },
     {
       "player": "easy_1",
@@ -2195,11 +2195,11 @@
       "moves_made": 623,
       "avg_move_ms": 0.006,
       "std_move_ms": 0.009,
-      "max_move_ms": 0.202,
-      "total_move_ms": 3.568,
-      "avg_build_ms": 0.014,
+      "max_move_ms": 0.193,
+      "total_move_ms": 3.637,
+      "avg_build_ms": 0.016,
       "std_build_ms": 0.005,
-      "max_build_ms": 0.043,
+      "max_build_ms": 0.038,
       "opponents": [
         {
           "opponent": "DanielaBot_0",
@@ -2262,7 +2262,7 @@
           "losses": 6
         }
       ],
-      "elo": 1141.364
+      "elo": 1139.683
     },
     {
       "player": "easy_0",
@@ -2272,13 +2272,13 @@
       "games": 216,
       "win_rate": 0.171,
       "moves_made": 623,
-      "avg_move_ms": 0.006,
-      "std_move_ms": 0.01,
-      "max_move_ms": 0.234,
-      "total_move_ms": 3.66,
-      "avg_build_ms": 0.012,
-      "std_build_ms": 0.005,
-      "max_build_ms": 0.032,
+      "avg_move_ms": 0.005,
+      "std_move_ms": 0.009,
+      "max_move_ms": 0.212,
+      "total_move_ms": 3.388,
+      "avg_build_ms": 0.015,
+      "std_build_ms": 0.007,
+      "max_build_ms": 0.081,
       "opponents": [
         {
           "opponent": "DanielaBot_0",
@@ -2341,23 +2341,23 @@
           "losses": 6
         }
       ],
-      "elo": 1128.672
+      "elo": 1125.428
     },
     {
       "player": "random_1",
-      "wins": 42,
-      "losses": 174,
+      "wins": 40,
+      "losses": 176,
       "forfeits": 0,
       "games": 216,
-      "win_rate": 0.194,
-      "moves_made": 961,
+      "win_rate": 0.185,
+      "moves_made": 968,
       "avg_move_ms": 0.01,
-      "std_move_ms": 0.017,
-      "max_move_ms": 0.208,
-      "total_move_ms": 9.187,
-      "avg_build_ms": 0.05,
-      "std_build_ms": 0.013,
-      "max_build_ms": 0.091,
+      "std_move_ms": 0.018,
+      "max_move_ms": 0.228,
+      "total_move_ms": 9.249,
+      "avg_build_ms": 0.052,
+      "std_build_ms": 0.02,
+      "max_build_ms": 0.213,
       "opponents": [
         {
           "opponent": "DanielaBot_0",
@@ -2396,13 +2396,13 @@
         },
         {
           "opponent": "hard_0",
-          "wins": 1,
-          "losses": 17
+          "wins": 0,
+          "losses": 18
         },
         {
           "opponent": "hard_1",
-          "wins": 1,
-          "losses": 17
+          "wins": 0,
+          "losses": 18
         },
         {
           "opponent": "medium_0",
@@ -2420,7 +2420,7 @@
           "losses": 9
         }
       ],
-      "elo": 1106.049
+      "elo": 1093.028
     },
     {
       "player": "LuciaBot_0",
@@ -2430,13 +2430,13 @@
       "games": 216,
       "win_rate": 0.194,
       "moves_made": 633,
-      "avg_move_ms": 0.004,
-      "std_move_ms": 0.004,
-      "max_move_ms": 0.042,
-      "total_move_ms": 2.308,
-      "avg_build_ms": 0.011,
+      "avg_move_ms": 0.003,
+      "std_move_ms": 0.002,
+      "max_move_ms": 0.017,
+      "total_move_ms": 1.899,
+      "avg_build_ms": 0.021,
       "std_build_ms": 0.006,
-      "max_build_ms": 0.042,
+      "max_build_ms": 0.059,
       "opponents": [
         {
           "opponent": "DanielaBot_0",
@@ -2499,7 +2499,7 @@
           "losses": 4
         }
       ],
-      "elo": 1075.672
+      "elo": 1077.339
     },
     {
       "player": "random_0",
@@ -2510,12 +2510,12 @@
       "win_rate": 0.227,
       "moves_made": 926,
       "avg_move_ms": 0.011,
-      "std_move_ms": 0.035,
-      "max_move_ms": 0.906,
-      "total_move_ms": 10.279,
-      "avg_build_ms": 0.05,
-      "std_build_ms": 0.013,
-      "max_build_ms": 0.088,
+      "std_move_ms": 0.036,
+      "max_move_ms": 0.96,
+      "total_move_ms": 9.966,
+      "avg_build_ms": 0.044,
+      "std_build_ms": 0.011,
+      "max_build_ms": 0.086,
       "opponents": [
         {
           "opponent": "DanielaBot_0",
@@ -2585,12 +2585,12 @@
     "players": 13,
     "matches": 78,
     "games": 1404,
-    "total_moves": 12685,
-    "avg_game_moves": 9.035,
+    "total_moves": 12699,
+    "avg_game_moves": 9.045,
     "longest_game_moves": 39,
-    "forfeits": 2,
-    "total_move_time_ms": 205238.251,
-    "total_build_time_ms": 89.226
+    "forfeits": 0,
+    "total_move_time_ms": 173790.41,
+    "total_build_time_ms": 94.595
   },
   "structure": {
     "type": "league",
